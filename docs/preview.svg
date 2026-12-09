@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="Tool-call rows followed by progress notes and the answer in one colour">
+  <defs>
+    <linearGradient id="rl-bubble" x1="200" y1="150" x2="608" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f8f6f"/>
+      <stop offset="1" stop-color="#1d5f4a"/>
+    </linearGradient>
+    <linearGradient id="rl-tool" x1="32" y1="52" x2="292" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9aa4b2" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#9aa4b2" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- tool-call rail -->
+  <path d="M44 84v76" stroke="#9aa4b2" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+  <rect x="32" y="64" width="212" height="26" rx="13" fill="url(#rl-tool)"/>
+  <rect x="56" y="73" width="96" height="8" rx="4" fill="#9aa4b2" fill-opacity="0.65"/>
+  <circle cx="44" cy="77" r="6" fill="#9aa4b2" fill-opacity="0.65"/>
+
+  <rect x="32" y="104" width="212" height="26" rx="13" fill="url(#rl-tool)"/>
+  <rect x="56" y="113" width="132" height="8" rx="4" fill="#9aa4b2" fill-opacity="0.65"/>
+  <circle cx="44" cy="117" r="6" fill="#9aa4b2" fill-opacity="0.65"/>
+
+  <rect x="32" y="144" width="212" height="26" rx="13" fill="url(#rl-tool)"/>
+  <rect x="56" y="153" width="72" height="8" rx="4" fill="#9aa4b2" fill-opacity="0.65"/>
+  <circle cx="44" cy="157" r="6" fill="#9aa4b2" fill-opacity="0.65"/>
+
+  <!-- language badge -->
+  <circle cx="596" cy="52" r="18" fill="none" stroke="#2f8f6f" stroke-opacity="0.75" stroke-width="2"/>
+  <ellipse cx="596" cy="52" rx="8" ry="18" fill="none" stroke="#2f8f6f" stroke-opacity="0.75" stroke-width="2"/>
+  <path d="M578 52h36" stroke="#2f8f6f" stroke-opacity="0.75" stroke-width="2"/>
+
+  <!-- progress note, same language as the answer -->
+  <rect x="200" y="186" width="408" height="42" rx="16" fill="url(#rl-bubble)"/>
+  <rect x="224" y="202" width="164" height="10" rx="5" fill="#ffffff" fill-opacity="0.85"/>
+
+  <!-- full answer -->
+  <rect x="200" y="240" width="408" height="48" rx="16" fill="url(#rl-bubble)"/>
+  <rect x="224" y="252" width="356" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.9"/>
+  <rect x="224" y="268" width="292" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.7"/>
+</svg>

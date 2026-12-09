@@ -1,0 +1,49 @@
+{
+  "name": "dsh-plugin-reply-language",
+  "version": "0.1.0",
+  "description": "Reply language follows the interface language: the 语言 preference in Settings also governs what the model writes, not only the interface copy.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "language",
+    "i18n",
+    "prompt"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "author": "Zhao Xin",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/owenzhao/dsh-plugin-reply-language.git"
+  },
+  "homepage": "https://github.com/owenzhao/dsh-plugin-reply-language#readme",
+  "bugs": {
+    "url": "https://github.com/owenzhao/dsh-plugin-reply-language/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

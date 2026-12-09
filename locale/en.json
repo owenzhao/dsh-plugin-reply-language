@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Reply language",
+    "description": "Makes the language you pick in Settings → General → Language govern what the model writes, not only the interface copy. Every message the model sends you uses it, including the short progress notes between tool calls; code, identifiers, file paths, commands, logs, and commit messages stay in English. The plugin adds no settings of its own: it reads the language you already chose, applies from your next message, and covers every session and subagent in the profile.",
+    "detail": "docs/DETAIL.md"
+  }
+}
