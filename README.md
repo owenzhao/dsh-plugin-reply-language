@@ -1,5 +1,7 @@
 # Reply language
 
+> [DSH Plugins](https://owenzhao.github.io/dsh-plugins/) · my DeepSeek Harness plugin collection
+
 Makes the interface language govern what the model writes.
 
 DSH keeps the choice from **设置 → 语言** in the `locale` settings namespace, but
