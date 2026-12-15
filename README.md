@@ -1,8 +1,14 @@
 # Reply language
 
+[简体中文](./README.zh.md) | English
+
 > [DSH Plugins](https://owenzhao.github.io/dsh-plugins/) · my DeepSeek Harness plugin collection
 
 Makes the interface language govern what the model writes.
+
+![DSH Settings → General → Language selector](docs/screenshot.png)
+
+*Real macOS app screenshot: the Language selector whose choice also sets the model's reply language.*
 
 DSH keeps the choice from **设置 → 语言** in the `locale` settings namespace, but
 only the client reads it: interface strings, `Intl` formatting, and the translate
