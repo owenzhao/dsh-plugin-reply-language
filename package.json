@@ -1,5 +1,5 @@
 {
-  "name": "dsh-plugin-reply-language",
+  "name": "@owenzhao/dsh-reply-language",
   "version": "0.1.0",
   "description": "Reply language follows the interface language: the 语言 preference in Settings also governs what the model writes, not only the interface copy.",
   "type": "module",
@@ -26,13 +26,15 @@
     "plugin",
     "language",
     "i18n",
-    "prompt"
+    "prompt",
+    "owen",
+    "owen zhao"
   ],
   "license": "MIT",
   "engines": {
     "dsh": ">=0.2.2-rc.1"
   },
-  "author": "Zhao Xin",
+  "author": "Owen Zhao（肇鑫）",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/owenzhao/dsh-plugin-reply-language.git"
@@ -45,5 +47,8 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
