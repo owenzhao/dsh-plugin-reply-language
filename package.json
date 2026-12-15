@@ -1,7 +1,7 @@
 {
   "name": "@owenzhao_is_here/dsh-reply-language",
-  "version": "0.1.1",
-  "description": "Reply language follows the interface language: the 语言 preference in Settings also governs what the model writes, not only the interface copy.",
+  "version": "0.1.2",
+  "description": "Makes the language chosen in Settings govern the model's reply language too.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
