@@ -20,4 +20,8 @@ DSH 把语言选择存在 `locale` 这个设置命名空间里，但只有客户
 
 ## 安装
 
-把本目录作为本地插件包加到 DSH（**插件 → 添加插件**），或用 `plugin_manager` 安装这个包目录。没有配置项。
+```sh
+dsh plugin --profile <profile> add @owenzhao_is_here/dsh-reply-language
+```
+
+也可以在 DSH 里打开 **插件 → 安装**，输入这个包名。没有配置项。

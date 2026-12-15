@@ -32,5 +32,8 @@ takes effect on the next message without a restart.
 
 ## Install
 
-Add this directory as a local bundle in DSH (**Plugins → Add plugin**), or install
-the package directory with `plugin_manager`. No configuration.
+```sh
+dsh plugin --profile <profile> add @owenzhao_is_here/dsh-reply-language
+```
+
+Or open **Plugins → Install** in DSH and enter the package name. No configuration.
