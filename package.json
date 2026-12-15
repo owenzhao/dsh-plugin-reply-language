@@ -1,5 +1,5 @@
 {
-  "name": "@owenzhao/dsh-reply-language",
+  "name": "@owenzhao_is_here/dsh-reply-language",
   "version": "0.1.0",
   "description": "Reply language follows the interface language: the 语言 preference in Settings also governs what the model writes, not only the interface copy.",
   "type": "module",
